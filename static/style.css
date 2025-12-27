@@ -1,0 +1,99 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #eecccc41;
+text-align: center;
+}
+
+nav {
+background: #c530a0;
+padding: 15px;
+}
+
+
+nav a {
+color: rgba(253, 253, 253, 0.829);
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+}
+
+
+nav a:hover {
+color: #ffcc00;
+}
+
+.about-box {
+display: flex;
+gap: 30px;
+margin-top: 20px;
+}
+
+.about-box img {
+width: 250px;
+border-radius: 10px;
+}
+
+.services-table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.services-table th,
+.services-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+.services-table th {
+    background-color: #6b0d5b;
+    color: white;
+}
+
+.services-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.services-table tr:hover {
+    background-color: #ddd;
+}
+.service-icon {
+    font-size: 30px;
+    color: #ff0000;
+}
+
+.container {
+padding: 40px;
+text-align: center;
+}
+
+
+.card {
+padding: 30px;
+margin: 5px;
+display: -moz-inline-grid;
+width: 200px;
+background-color: #d6bace;  
+border-radius: 10px;
+}
+
+
+input, textarea {
+width: 90%;
+padding: 8px;
+margin: 5px;
+}
+
+button {
+padding: 8px 15px;
+background: #d80ad8;
+color: white;
+border: none;
+}
+
+section {
+padding: 60px 20px;
+}

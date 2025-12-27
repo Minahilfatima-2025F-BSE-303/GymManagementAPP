@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/services">services</a>
+<a href="/gallery">Gallery</a>
+<a href="/contact">Contact</a>
+<a href="/login">Login</a>
+</nav>
+
+
+<div class="container">
+<h2>Contact Us</h2>
+<form method="post">
+<input type="text" placeholder="Name" required><br>
+<input type="email" placeholder="Email" required><br>
+<textarea placeholder="Message"></textarea><br>
+<button type="submit">Submit</button>
+</form>
+<p>{{ msg }}</p>
+</div>
+
+
+</body>
+</html>

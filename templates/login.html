@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="/static/style.css" />
+<body>
+
+
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/services">services</a>
+<a href="/gallery">Gallery</a>
+<a href="/contact">Contact</a>
+<a href="/login">Login</a>
+</nav>
+
+
+<div class="container">
+<h2>Login</h2>
+<form method="post">
+<input type="text" placeholder="Username" required><br>
+<input type="password" placeholder="Password" required><br>
+<button type="submit">Login</button>
+</form>
+<p>{{ msg }}</p>
+<p>New user? <a href="/register">Register</a></p>
+</div>
+
+
+</body>
+</html>
